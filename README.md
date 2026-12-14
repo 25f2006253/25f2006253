@@ -1,19 +1,33 @@
-# Hi there, I'm VANSHI LAL YADAV! 👋
+### Hi there, I'm Vanshi Lal Yadav 👋
 
-I am an aspiring Data Scientist and Web Developer currently pursuing my **BS in Data Science and Applications** from **IIT Madras** (Diploma Level). I love solving problems using data and building clean, functional web applications.
+I am a **BS in Data Science and Applications** student at **IIT Madras**, focused on building scalable full-stack web applications, relational database architectures, and AI-integrated digital solutions.
 
-## 🎓 About Me
-- 🔭 I’m currently working on my **MAD 1 (Modern Application Development 1)** Project.
-- 🌱 I’m deepening my knowledge in Python, SQL, Application Development, and Data Structures.
-- ⚡ Fun fact: I am building my very first GitHub profile right now!
+- 🔭 **Currently working on:** Responsive web applications, RESTful APIs, and data-driven backend systems
+- 🌱 **Currently learning:** React.js, Next.js, TypeScript, and Cloud Deployment workflows
+- 🎓 **Certifications:** Oracle Agentic AI Certified Foundations Associate
+- 📍 **Location:** Lucknow, Uttar Pradesh, India
+- 📫 **Reach me at:** [vanshilal870@gmail.com](mailto:vanshilal870@gmail.com)
+- 🔗 **Connect with me:** [LinkedIn](https://linkedin.com)
 
-## 🛠️ Tech Stack & Skills
-- **Languages:** Python, SQL, HTML, CSS
-- **Frameworks & Tools:** Flask, SQLite, Git & GitHub
+---
 
-## 📊 IITM Coursework Highlights
-- Foundational Level (Completed)
-- Diploma Level (In Progress): Modern Application Development 1
+### 🛠️ Tech Stack & Tools
 
-## 🤝 Connect with Me
-- **Email:** vanshilal870@gmail.com 
+**Frontend & Web Fundamentals**
+- HTML5, CSS3, Bootstrap, Responsive Design
+- JavaScript (ES6+), React.js (Foundational)
+
+**Backend & APIs**
+- Python, Flask, RESTful APIs, HTTP, JSON, User Authentication
+
+**Databases & Analytics**
+- PostgreSQL, SQLite, Advanced SQL (Query Optimization, Schema Design, Indexing)
+- Python Data Stack, MS Excel
+
+**AI, Cloud & Developer Tools**
+- Git, GitHub, Agentic AI Workflows, RAG, Technical Documentation
+
+---
+
+### 📌 Note on Academic Repositories
+*Coursework and evaluated academic projects are maintained in private repositories in accordance with institutional academic integrity guidelines. Architecture walkthroughs and live demonstrations are available during technical interviews.*
